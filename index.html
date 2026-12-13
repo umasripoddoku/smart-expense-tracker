@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e293b" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header & Month/Year Filter -->
+    <header class="app-header">
+      <h1>💰 My Tracker</h1>
+      <div class="filters">
+        <select id="monthSelect" aria-label="Select Month">
+          <option value="all">All Months (Year)</option>
+          <option value="0">January</option>
+          <option value="1">February</option>
+          <option value="2">March</option>
+          <option value="3">April</option>
+          <option value="4">May</option>
+          <option value="5">June</option>
+          <option value="6">July</option>
+          <option value="7">August</option>
+          <option value="8">September</option>
+          <option value="9">October</option>
+          <option value="10">November</option>
+          <option value="11">December</option>
+        </select>
+        <select id="yearSelect" aria-label="Select Year"></select>
+      </div>
+    </header>
+
+    <!-- Auto Calculator Summary -->
+    <section class="summary-card">
+      <div class="sum-box incoming-text">
+        <span>Incoming</span>
+        <strong id="totalIncoming">₹0</strong>
+      </div>
+      <div class="sum-box outgoing-text">
+        <span>Outgoing</span>
+        <strong id="totalOutgoing">₹0</strong>
+      </div>
+      <div class="sum-box balance-text">
+        <span>Balance</span>
+        <strong id="totalBalance">₹0</strong>
+      </div>
+    </section>
+
+    <!-- Two Folders: Outgoing & Incoming -->
+    <div class="folder-tabs" id="folderTabs">
+      <button class="tab-btn active" data-folder="outgoing">📤 Outgoing</button>
+      <button class="tab-btn" data-folder="incoming">📥 Incoming</button>
+    </div>
+
+    <!-- Transactions List / Yearly Table -->
+    <main class="list-area">
+      <div class="list-header" id="listHeader">
+        <span>Item - Amount</span>
+        <span>Date & Time</span>
+      </div>
+      <ul id="transactionList" class="transaction-list"></ul>
+      <p id="emptyMsg" class="empty-msg">No records found. Tap Mic to speak!</p>
+    </main>
+
+    <!-- Bottom Voice & Quick Type Bar -->
+    <footer class="bottom-bar">
+      <p id="voiceStatus" class="voice-status">మైక్ నొక్కి చెప్పండి (ఉదా: "బిర్యానీ 100" / "biryani 100")</p>
+      <div class="input-controls">
+        <input type="text" id="manualInput" placeholder="Or type: biryani 100" />
+        <button id="addBtn" class="add-btn" title="Add">➕</button>
+        <button id="micBtn" class="mic-btn" title="Speak">🎤</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="editModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Edit Entry</h3>
+      <input type="text" id="editName" placeholder="Item name" />
+      <input type="number" id="editAmount" placeholder="Amount" />
+      <div class="modal-actions">
+        <button id="cancelEdit" class="btn-cancel">Cancel</button>
+        <button id="saveEdit" class="btn-save">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
