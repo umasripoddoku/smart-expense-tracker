@@ -1,42 +1,36 @@
-# 💰 Voice Expense Tracker (PWA)
+# 🎙️ Voice Expense Tracker (PWA)
 
-A smart, offline-first **Voice Expense & Income Tracker** web application that allows users to record their daily expenses and income effortlessly using voice commands in both **Telugu** and **English**. Built as a Progressive Web App (PWA), it can be installed directly onto a mobile home screen and works seamlessly offline.
+A simple, fast, and offline-capable **Progressive Web App (PWA)** to track your daily income and expenses using **Voice** (Telugu & English) or **Text** input.
 
 🔗 **Live Demo:** [https://github.io](https://github.io)
 
 ---
 
-## ✨ Key Features
+## ✨ Features
 
-* 🎙️ **Bilingual Voice Input (Telugu + English):** Speak naturally without switching languages (e.g., *"బిర్యానీ 100"* or *"shopping 500"*). The app automatically extracts the item name and amount.
-* 📴 **100% Offline Support (PWA):** Powered by Service Workers and `LocalStorage`, all transactions stay safely on the user's device and the app opens even without an internet connection.
-* 📂 **Outgoing & Incoming Folders:** Separate tabs to organize money spent (**Outgoing**) and money received (**Incoming**) with automatic date and timestamp (`DD/MM/YYYY HH:MM`).
-* 🧮 **Real-Time Auto Calculator:** Automatically calculates total Incoming, total Outgoing, and Remaining Balance.
-* 📅 **Month & Year Filter + Yearly Summary:** View transactions for any specific month or select **"All Months"** to compare month-by-month totals across an entire year.
-* ✏️ **Quick Edit, Delete & Manual Input:** Easily edit or delete any recorded entry, or use quick text typing alongside voice input.
-
----
-
-## 🛠️ Tech Stack Used
-
-* **Frontend:** HTML5, CSS3 (Responsive Mobile-First UI)
-* **Logic & Parsing:** Vanilla JavaScript (ES6+), Regex Text Parsing
-* **Voice Recognition:** Web Speech API (`te-IN` for Telugu & Indian English)
-* **Storage & Offline:** Browser `LocalStorage`, Service Workers (`sw.js`), Web App Manifest (`manifest.json`)
-* **Deployment:** GitHub Pages
+* **🎤 Voice & Text Input:** Quickly add expenses or income by speaking (supports Telugu & English, e.g., *"బిర్యానీ 100"* or *"biryani 100"*) or typing.
+* **📊 Monthly & Yearly Tracking:** Filter transactions by Month and Year with automatic calculation of **Incoming**, **Outgoing**, and **Balance**.
+* **🔍 Instant Search:** Easily search and filter past transactions by item name (e.g., *petrol*, *biryani*).
+* **☑️ Multi-Select & Total:** Select multiple entries at once using the **Total** button to calculate their combined sum instantly.
+* **✏️ Edit & Delete:** Modify or remove any saved entry with a single tap.
+* **📱 Installable & Offline Ready (PWA):** Works smoothly without an internet connection and can be installed directly onto your mobile home screen.
+* **💾 Local Storage:** All your financial data stays private and is saved locally in your browser.
 
 ---
 
-## 📱 How to Install on Mobile
+## 🛠️ Technologies Used
 
-1. Open the [Live Demo Link](https://github.io) in **Google Chrome** on your phone.
-2. Tap the **three dots (⋮)** in the top-right corner.
-3. Select **"Add to Home screen"** or **"Install and create shortcut"**.
-4. Open **My Tracker** from your home screen and allow microphone permissions when prompted.
+* **HTML5** – Structure & Layout
+* **CSS3** – Responsive Dark UI Styling
+* **JavaScript (ES6)** – App Logic, Web Speech API (Voice Recognition), & LocalStorage
+* **Service Worker & Web Manifest** – PWA Offline Caching & App Installation
 
 ---
 
-## 👩‍💻 Author
+## 🚀 How to Use
 
-**Umasri Poddoku**  
-*GitHub:* [@umasripoddoku](https://github.com)
+1. Open the [Live App](https://github.io).
+2. Choose **Outgoing** or **Incoming**.
+3. Tap the **Mic 🎤** button and speak (e.g., *"petrol 300"*), or type in the input box and click **`+`**.
+4. Use the **Search** bar to find specific items, or tap **Total** to select multiple items and view their combined total.
+5.
