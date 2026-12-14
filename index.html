@@ -55,6 +55,24 @@
       <button class="tab-btn" data-folder="incoming">📥 Incoming</button>
     </div>
 
+    <!-- Search & Total Bar -->
+    <div class="search-bar-container" id="searchContainer">
+      <input type="text" id="searchInput" placeholder="🔍 Search (e.g. petrol)..." />
+      <button id="clearSearchBtn" class="clear-search hidden" title="Clear">✖</button>
+      <button id="searchTotalBtn" class="action-total-btn">Total</button>
+      <span id="searchTotalResult" class="total-badge hidden">₹0</span>
+    </div>
+
+    <!-- Long-Press Multi-Select Bar -->
+    <div class="select-bar hidden" id="selectBar">
+      <span id="selectedCountText">Selected: 0</span>
+      <div class="select-bar-actions">
+        <span id="selectedTotalResult" class="total-badge hidden">₹0</span>
+        <button id="calcSelectedBtn" class="action-total-btn">Total</button>
+        <button id="cancelSelectBtn" class="btn-cancel-select">Cancel</button>
+      </div>
+    </div>
+
     <!-- Transactions List / Yearly Table -->
     <main class="list-area">
       <div class="list-header" id="listHeader">

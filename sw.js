@@ -1,3 +1,4 @@
+```javascript
 const CACHE_NAME = 'voice-tracker-v2';
 const ASSETS = [
   './',

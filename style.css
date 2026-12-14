@@ -106,6 +106,90 @@ body {
   color: white;
 }
 
+/* Search & Multi-Select Bars */
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #162032;
+  border-bottom: 1px solid #334155;
+}
+
+.search-bar-container input {
+  flex: 1;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.85rem;
+}
+
+.clear-search {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.select-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  background: #0284c7;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.select-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.action-total-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.select-bar .action-total-btn {
+  background: #0f172a;
+}
+
+.btn-cancel-select {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.total-badge {
+  background: #22c55e;
+  color: #0f172a;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
 /* List Area */
 .list-area {
   flex: 1;
@@ -123,6 +207,7 @@ body {
   position: sticky;
   top: 0;
   background: #1e293b;
+  z-index: 5;
 }
 
 .transaction-list {
@@ -135,11 +220,22 @@ body {
   align-items: center;
   padding: 12px 8px;
   border-bottom: 1px solid #334155;
+  user-select: none;
+  transition: background 0.15s;
+}
+
+.tx-item.selected {
+  background: rgba(56, 189, 248, 0.22);
+  border-left: 4px solid #38bdf8;
+  border-radius: 6px;
 }
 
 .tx-left {
   font-weight: 600;
   font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .tx-amount {
@@ -186,6 +282,7 @@ body {
   background: #0f172a;
   padding: 10px 16px 14px;
   border-top: 1px solid #334155;
+  z-index: 10;
 }
 
 .voice-status {
@@ -256,8 +353,6 @@ body {
   align-items: center;
   z-index: 50;
 }
-
-.modal.hidden { display: none; }
 
 .modal-content {
   background: #1e293b;
