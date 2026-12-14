@@ -33,4 +33,3 @@ A simple, fast, and offline-capable **Progressive Web App (PWA)** to track your 
 2. Choose **Outgoing** or **Incoming**.
 3. Tap the **Mic 🎤** button and speak (e.g., *"petrol 300"*), or type in the input box and click **`+`**.
 4. Use the **Search** bar to find specific items, or tap **Total** to select multiple items and view their combined total.
-5.
